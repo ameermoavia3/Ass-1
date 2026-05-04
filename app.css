@@ -11,5 +11,29 @@
     
 }
 
+.custom-box {
+  height: 300px;
+}
 
+@media (max-width: 768px) {
+  .section-2 {
+    min-height: 400px; /* ya jitni chaho kam height */
+  }
+}
+
+
+/* .links {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+  .links {
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+ */
 
